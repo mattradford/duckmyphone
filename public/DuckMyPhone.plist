@@ -154,6 +154,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>berk</string>
+		<key>shortcut</key>
+		<string>berk</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>berks</string>
+		<key>shortcut</key>
+		<string>berks</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>bitch</string>
 		<key>shortcut</key>
 		<string>bitch</string>
@@ -295,12 +307,6 @@
 		<string>cockbags</string>
 		<key>shortcut</key>
 		<string>cockbags</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>cockfoam</string>
-		<key>shortcut</key>
-		<string>cockfoam</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -547,6 +553,12 @@
 		<string>jizz</string>
 		<key>shortcut</key>
 		<string>jizz</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>jobbies</string>
+		<key>shortcut</key>
+		<string>jobbies</string>
 	</dict>
 	<dict>
 		<key>phrase</key>

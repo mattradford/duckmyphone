@@ -28,6 +28,8 @@ Updated: 30 November 2026
 * bdsm
 * bellend
 * bellends
+* berk
+* berks
 * bitch
 * bitches
 * bitchy
@@ -52,7 +54,6 @@ Updated: 30 November 2026
 * cock
 * cockbag
 * cockbags
-* cockfoam
 * cockmonger
 * cockmongers
 * cocks
@@ -94,6 +95,7 @@ Updated: 30 November 2026
 * jackasses
 * jism
 * jizz
+* jobbies
 * jobby
 * knobcheese
 * knobend
