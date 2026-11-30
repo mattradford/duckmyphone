@@ -1,7 +1,7 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 30 November 2026. 185 words.
+Updated: 30 November 2026. 183 words.
 
 ### 🦆 Core (75)
 
@@ -160,13 +160,11 @@ Updated: 30 November 2026. 185 words.
 * weeb
 * weebs
 
-### 🇦🇺 Australian (16)
+### 🇦🇺 Australian (14)
 
 * bludger
 * dag
 * deadshit
-* dipshit
-* dipshits
 * drongo
 * dropkick
 * dunny
