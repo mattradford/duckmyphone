@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Duck My iPhone 🦆</title>
-  <meta name="description" content="Stop your iPhone autocorrecting your swearing. Add {{count}} words to your phone in one tap.">
-  <meta property="og:title" content="Duck My iPhone 🦆">
-  <meta property="og:description" content="Stop your iPhone autocorrecting your swearing.">
+  <title>Duck My Phone 🦆</title>
+  <meta name="description" content="Stop your phone autocorrecting your swearing. Add {{count}} words to your phone in one tap.">
+  <meta property="og:title" content="Duck My Phone 🦆">
+  <meta property="og:description" content="Stop your phone autocorrecting your swearing.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦆</text></svg>">
   <style>
     :root { --bg: #fff8d6; --ink: #1d1a12; --accent: #f2a900; --muted: #6b6250; --card: #ffffff; }
@@ -32,34 +32,70 @@
     .words { columns: 3 9em; column-gap: 1.5em; padding: 12px 0 0; margin: 0; list-style: none; color: var(--muted); }
     footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
     a { color: inherit; }
+    .tabs { display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 18px; border-radius: 999px; background: var(--card);
+      box-shadow: 0 1px 0 rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.06); }
+    .tabs input { position: absolute; opacity: 0; pointer-events: none; }
+    .tabs label { padding: 8px 20px; border-radius: 999px; cursor: pointer; font-weight: 700; color: var(--muted); }
+    .tabs input:checked + label { background: var(--accent); color: #1d1a12; }
+    .tabs input:focus-visible + label { outline: 2px solid var(--ink); outline-offset: 2px; }
+    #panel-android { display: none; }
+    body:has(#tab-android:checked) #panel-iphone { display: none; }
+    body:has(#tab-android:checked) #panel-android { display: block; }
   </style>
 </head>
 <body>
 <main>
-  <h1>Duck My iPhone 🦆</h1>
-  <p class="lede">Your iPhone thinks you meant <em>duck</em>. You didn't. Teach it {{count}} words it's too polite to know.</p>
+  <h1>Duck My Phone 🦆</h1>
+  <p class="lede">Your phone thinks you meant <em>duck</em>. You didn't. Teach it {{count}} words it's too polite to know.</p>
   <p class="note">The words are mostly British English: <em>arse</em>, <em>bellend</em>, <em>pillock</em> and friends, with some American ones for good measure.</p>
-  <p class="note">Since iOS 17, your iPhone learns your swearing eventually. This gets it right from day one, and makes swipe typing work.</p>
+  <p class="note">Phones learn your swearing eventually. This gets it right from day one, and makes swipe typing work.</p>
 
+  <div class="tabs" role="tablist" aria-label="Your phone">
+    <input type="radio" name="phone" id="tab-iphone" checked>
+    <label for="tab-iphone" role="tab">iPhone</label>
+    <input type="radio" name="phone" id="tab-android">
+    <label for="tab-android" role="tab">Android</label>
+  </div>
+
+  <div class="panel" id="panel-iphone">
   <section class="card">
     <h2>Easy mode</h2>
-    <p>Adds a contact whose name is every word, so autocorrect stops "fixing" them. It won't suggest them or let you swipe-type them; for that, use advanced mode.</p>
-    <a class="btn" href="/DuckMyiPhone.vcf">Download the contact card</a>
+    <p>Adds a contact whose name is every word, so autocorrect stops "fixing" them. It won't suggest them or let you swipe-type them; for that, use advanced mode. Undo it by deleting the contact.</p>
+    <a class="btn" href="/DuckMyPhone.vcf">Download the contact card</a>
     <p>Open it on your iPhone and tap <strong>Add to Contacts</strong>, or add it to any contacts account that syncs with your phone.</p>
   </section>
 
   <section class="card">
     <h2>Advanced mode</h2>
     <p>Adds the words as text replacements, so your phone suggests them and swipe typing works. You need a Mac signed in to the same Apple Account as your iPhone. Text replacements sync between them through iCloud, not through a file, so iCloud must be on for both. The iPhone can't import the file itself.</p>
-    <a class="btn" href="/DuckMyiPhone.plist">Download the dictionary</a>
+    <a class="btn" href="/DuckMyPhone.plist">Download the dictionary</a>
     <ol>
       <li>Get the file onto the Mac: download it there, or use AirDrop, Dropbox or any other way.</li>
       <li>On the Mac, open <strong>System Settings → Keyboard → Text Replacements…</strong></li>
-      <li>Drag <em>DuckMyiPhone.plist</em> into the list.</li>
+      <li>Drag <em>DuckMyPhone.plist</em> into the list.</li>
       <li>Wait for it to sync to your phone.</li>
     </ol>
     <p>This also adds the words on your Mac. Removing them there removes them from your phone too. More in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac">Apple's help</a>.</p>
   </section>
+  </div>
+
+  <div class="panel" id="panel-android">
+  <section class="card">
+    <h2>Gboard (most Android phones)</h2>
+    <p>Gboard is Google's keyboard and the default on most Android phones. Two steps, no computer needed.</p>
+    <ol>
+      <li><strong>Stop it hiding swearing:</strong> Gboard settings → <strong>Text correction</strong> → turn off <strong>Block offensive words</strong>.</li>
+      <li><strong>Add the words:</strong> download the dictionary on your phone, then Gboard settings → <strong>Dictionary → Personal dictionary</strong> → pick your language (or All languages) → <strong>⋮ → Import</strong>, and choose <em>DuckMyPhone-Gboard.zip</em>.</li>
+    </ol>
+    <a class="btn" href="/DuckMyPhone-Gboard.zip">Download the Gboard dictionary</a>
+    <p>Import it once only. Importing the same dictionary twice can upset Gboard until you restart your phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>Samsung Keyboard and others</h2>
+    <p>Samsung Keyboard and SwiftKey can't import a word list. They learn from what you type, so type the words a few times and they'll stop "correcting" them. Or switch to Gboard (free on the Play Store) and use the steps above.</p>
+  </section>
+  </div>
 
   <details>
     <summary>See all {{count}} words (rude, obviously)</summary>
@@ -69,9 +105,13 @@
   </details>
 
   <footer>
-    <p>A <a href="https://mattrad.uk">mattrad</a> joint · <a href="https://github.com/mattradford/duckmyiphone">Source on GitHub</a> · suggest a word with a pull request.</p>
-    <p>Not authorised, sponsored or approved by Apple Inc. iPhone, Mac and iCloud are trademarks of Apple Inc.</p>
+    <p>A <a href="https://mattrad.uk">mattrad</a> joint · <a href="https://github.com/mattradford/duckmyphone">Source on GitHub</a> · suggest a word with a pull request.</p>
+    <p>Not authorised, sponsored or approved by Apple or Google. iPhone, Mac and iCloud are trademarks of Apple Inc. Android and Gboard are trademarks of Google LLC.</p>
   </footer>
 </main>
+<script>
+  // Show the Android steps by default on Android phones.
+  if (/Android/i.test(navigator.userAgent)) document.getElementById("tab-android").checked = true;
+</script>
 </body>
 </html>

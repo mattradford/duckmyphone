@@ -1,4 +1,4 @@
-## Duck My iPhone
+## Duck My Phone
 
 ### Word List
 Updated: 30 November 2026

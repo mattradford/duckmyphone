@@ -1,9 +1,13 @@
-/DuckMyiPhone.vcf
+/DuckMyPhone.vcf
   Content-Type: text/vcard; charset=utf-8
 
-/DuckMyiPhone.plist
+/DuckMyPhone.plist
   Content-Type: application/x-plist
-  Content-Disposition: attachment; filename="DuckMyiPhone.plist"
+  Content-Disposition: attachment; filename="DuckMyPhone.plist"
+
+/DuckMyPhone-Gboard.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="DuckMyPhone-Gboard.zip"
 
 /*
   X-Content-Type-Options: nosniff

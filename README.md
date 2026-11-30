@@ -1,25 +1,27 @@
-# Duck My iPhone 🦆
-**[duckmyiphone.mattrad.uk](https://duckmyiphone.mattrad.uk)**
+# Duck My Phone 🦆
+**[duckmyphone.mattrad.uk](https://duckmyphone.mattrad.uk)**
 
-Files for adding obscenities to iPhone® to stop autocorrect. Because you did not mean *duck*.
+Files for adding obscenities to iPhone® and Android phones to stop autocorrect. Because you did not mean *duck*.
 
 The words are mostly **British English** (*arse*, *bellend*, *pillock*…), with some American ones too.
 
-Since iOS 17, your iPhone learns your swearing eventually. This gets it right
-from day one, and makes swipe typing work.
+Phones learn your swearing eventually. This gets it right from day one, and
+makes swipe typing work.
 
 ## Word List
 [See the word list](wordlist.md)
 
-## Easy Mode
+## iPhone
+
+### Easy Mode
 Easy mode adds a contact to your device contacts with all the words in the name.
 This will stop your phone from autocorrecting *fuck* to *duck*. It will
 not make your phone suggest the words and will not let you autospell them with
 swipe typing. For those you need to use Advanced Mode.
 
-1. Download the [contact card](public/DuckMyiPhone.vcf) and save to phone's contact app or save to another contact account that syncs with your phone.
+1. Download the [contact card](public/DuckMyPhone.vcf) and save to phone's contact app or save to another contact account that syncs with your phone.
 
-## Advanced Mode
+### Advanced Mode
 Advanced mode adds to your phone's dictionary. This will make your phone suggest the words if you misspell them and allow you to use the words when swipe typing. This requires a Mac® signed in to the same Apple Account as your phone, and it will also add the words to your computer's dictionary.
 
 ### Requirements
@@ -34,34 +36,51 @@ If you do not have a Mac, or cannot use iCloud, you will need to use **Easy Mode
 
 ### Download the dictionary
 
-  * Get the [Duck My iPhone Dictionary](public/DuckMyiPhone.plist) onto your Mac: download it there, or use AirDrop, Dropbox or anything else
+  * Get the [Duck My Phone Dictionary](public/DuckMyPhone.plist) onto your Mac: download it there, or use AirDrop, Dropbox or anything else
 
 ### Import text replacements
 
   1. On the Mac, open **System Settings → Keyboard → Text Replacements…**
-  1. Drag *DuckMyiPhone.plist* from where you downloaded it into the list
+  1. Drag *DuckMyPhone.plist* from where you downloaded it into the list
   1. The dictionary will sync with your phone
 
 You can add your own words in the same list. To share your dictionary with others or for more details on importing and sharing text replacements, see the <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac" target="_blank">official help article</a>.
 
 Note: this will also add these words to your computer's dictionary. If you change or remove the words on the computer it will also do the same on your phone.
 
+## Android
+
+### Gboard (most Android phones)
+1. Gboard settings → **Text correction** → turn off **Block offensive words**.
+2. Download the [Gboard dictionary](public/DuckMyPhone-Gboard.zip) on your phone.
+3. Gboard settings → **Dictionary → Personal dictionary** → your language (or
+   All languages) → **⋮ → Import**, and choose *DuckMyPhone-Gboard.zip*.
+
+Import it once only: importing the same dictionary twice can upset Gboard until
+you restart the phone.
+
+### Samsung Keyboard, SwiftKey and others
+They can't import a word list. They learn from what you type, so type the words
+a few times. Or install Gboard and use the steps above.
+
 ## Adding words
 `words.txt` is the only list to edit (one word per line). Then run:
 
     npm run words
 
-That rebuilds the contact card, the dictionary and `wordlist.md`. The website is
+That rebuilds the contact card, the iPhone dictionary, the Gboard dictionary
+and `wordlist.md`. The website is
 built from the same list by `npm run build` (Cloudflare Pages runs this).
 
 ## Hosting
-Cloudflare Pages, project `duckmyiphone`: build command `npm run build`, output
+Cloudflare Pages, project `duckmyphone`: build command `npm run build`, output
 directory `public`. Local preview: `npm install && npm run dev`.
 
 #### Disclaimer
 
-This project is not authorized, sponsored, or otherwise approved by Apple Inc.
+This project is not authorized, sponsored, or otherwise approved by Apple Inc. or Google LLC.
 Apple logo®, iPhone®, Mac® and iCloud® are registered trademarks of Apple Inc.
+Android and Gboard are trademarks of Google LLC.
 
 ---
 

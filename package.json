@@ -1,8 +1,8 @@
 {
-  "name": "duckmyiphone",
+  "name": "duckmyphone",
   "version": "1.0.0",
   "private": true,
-  "description": "Stop your iPhone autocorrecting your swearing",
+  "description": "Stop your phone autocorrecting your swearing",
   "license": "MIT",
   "type": "module",
   "scripts": {
