@@ -22,11 +22,14 @@ Advanced mode adds to your phone's dictionary. This will make your phone suggest
   1. Sign in to your iPhone and Mac with the same Apple Account
   1. Turn on iCloud syncing on both
 
-If you do not have access to a Mac, or are unable to use iCloud or iCloud Drive you will need to use **Easy Mode** which has limited functionality.
+Text replacements sync between devices through your Apple Account (iCloud), not
+through a file, so it has to be iCloud. The iPhone can't import the file itself.
+
+If you do not have a Mac, or cannot use iCloud, you will need to use **Easy Mode** which has limited functionality.
 
 ### Download the dictionary
 
-  * Download the [Duck My Phone Dictionary](public/DuckMyPhone.plist) on your computer
+  * Get the [Duck My Phone Dictionary](public/DuckMyPhone.plist) onto your Mac: download it there, or use AirDrop, Dropbox or anything else
 
 ### Import text replacements
 
