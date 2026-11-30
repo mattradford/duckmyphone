@@ -1,7 +1,9 @@
-# Duck My Phone 🦆
-**[duckmyphone.mattrad.uk](https://duckmyphone.mattrad.uk)**
+# Duck My iPhone 🦆
+**[duckmyiphone.mattrad.uk](https://duckmyiphone.mattrad.uk)**
 
 Files for adding obscenities to iPhone® to stop autocorrect. Because you did not mean *duck*.
+
+The words are mostly **British English** (*arse*, *bellend*, *pillock*…), with some American ones too.
 
 ## Word List
 [See the word list](wordlist.md)
@@ -12,7 +14,7 @@ This will stop your phone from autocorrecting *fuck* to *duck*. It will
 not make your phone suggest the words and will not let you autospell them with
 swipe typing. For those you need to use Advanced Mode.
 
-1. Download the [contact card](public/DuckMyPhone.vcf) and save to phone's contact app or save to another contact account that syncs with your phone.
+1. Download the [contact card](public/DuckMyiPhone.vcf) and save to phone's contact app or save to another contact account that syncs with your phone.
 
 ## Advanced Mode
 Advanced mode adds to your phone's dictionary. This will make your phone suggest the words if you misspell them and allow you to use the words when swipe typing. This requires a Mac® signed in to the same Apple Account as your phone, and it will also add the words to your computer's dictionary.
@@ -29,12 +31,12 @@ If you do not have a Mac, or cannot use iCloud, you will need to use **Easy Mode
 
 ### Download the dictionary
 
-  * Get the [Duck My Phone Dictionary](public/DuckMyPhone.plist) onto your Mac: download it there, or use AirDrop, Dropbox or anything else
+  * Get the [Duck My iPhone Dictionary](public/DuckMyiPhone.plist) onto your Mac: download it there, or use AirDrop, Dropbox or anything else
 
 ### Import text replacements
 
   1. On the Mac, open **System Settings → Keyboard → Text Replacements…**
-  1. Drag *DuckMyPhone.plist* from where you downloaded it into the list
+  1. Drag *DuckMyiPhone.plist* from where you downloaded it into the list
   1. The dictionary will sync with your phone
 
 You can add your own words in the same list. To share your dictionary with others or for more details on importing and sharing text replacements, see the <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac" target="_blank">official help article</a>.
@@ -50,7 +52,7 @@ That rebuilds the contact card, the dictionary and `wordlist.md`. The website is
 built from the same list by `npm run build` (Cloudflare Pages runs this).
 
 ## Hosting
-Cloudflare Pages, project `duckmyphone`: build command `npm run build`, output
+Cloudflare Pages, project `duckmyiphone`: build command `npm run build`, output
 directory `public`. Local preview: `npm install && npm run dev`.
 
 #### Disclaimer
