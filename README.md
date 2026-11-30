@@ -1,7 +1,7 @@
 # Duck My Phone 🦆
 **[duckmyphone.mattrad.uk](https://duckmyphone.mattrad.uk)**
 
-Files for adding obscenities to iPhone® and Android phones to stop autocorrect. Because you did not mean *duck*.
+Files for adding profanities to iPhone® and Android phones to stop autocorrect. Because you did not mean *duck*.
 
 Pick your swearing on the website: **Core** plus 🇬🇧 British, 🇺🇸 American,
 🇦🇺 Australian and 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish sets. The files in `public/` are the default
