@@ -78,15 +78,9 @@ The lists are in `words/`, one word per line: `core.txt`, `uk.txt`, `us.txt`,
 That rebuilds the default files and `wordlist.md`. See
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Hosting
-Cloudflare Pages, project `duckmyphone`: build command `npm run build`, output
-directory `public`. A Pages Function (`functions/_middleware.js`) builds the
-files for any `?r=` mix, using the same code as the build (`lib/generate.js`).
-Local preview: `npm install && npm run dev`.
-
 #### Disclaimer
 
-This project is not authorized, sponsored, or otherwise approved by Apple Inc. or Google LLC.
+This project is not authorised, sponsored, or otherwise approved by Apple Inc. or Google LLC.
 Apple logo®, iPhone®, Mac® and iCloud® are registered trademarks of Apple Inc.
 Android and Gboard are trademarks of Google LLC.
 
