@@ -184,12 +184,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>blumpkin</string>
-		<key>shortcut</key>
-		<string>blumpkin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>bollocking</string>
 		<key>shortcut</key>
 		<string>bollocking</string>
@@ -448,18 +442,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>fudgepacker</string>
-		<key>shortcut</key>
-		<string>fudgepacker</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>fudgepackers</string>
-		<key>shortcut</key>
-		<string>fudgepackers</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>gobshite</string>
 		<key>shortcut</key>
 		<string>gobshite</string>
@@ -580,12 +562,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>queef</string>
-		<key>shortcut</key>
-		<string>queef</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>scrote</string>
 		<key>shortcut</key>
 		<string>scrote</string>
@@ -640,27 +616,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>skeet</string>
-		<key>shortcut</key>
-		<string>skeet</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>splooge</string>
 		<key>shortcut</key>
 		<string>splooge</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>thot</string>
-		<key>shortcut</key>
-		<string>thot</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>tig</string>
-		<key>shortcut</key>
-		<string>tig</string>
 	</dict>
 	<dict>
 		<key>phrase</key>

@@ -33,7 +33,6 @@ Updated: 30 November 2026
 * bitties
 * blowjob
 * blowjobs
-* blumpkin
 * bollocking
 * bollocks
 * boner
@@ -77,8 +76,6 @@ Updated: 30 November 2026
 * fucker
 * fucking
 * fucks
-* fudgepacker
-* fudgepackers
 * gobshite
 * ho
 * horseshit
@@ -99,7 +96,6 @@ Updated: 30 November 2026
 * pisshead
 * pussies
 * pussy
-* queef
 * scrote
 * shart
 * sharted
@@ -109,10 +105,7 @@ Updated: 30 November 2026
 * shits
 * shitter
 * shitty
-* skeet
 * splooge
-* thot
-* tig
 * tit
 * tits
 * titties
