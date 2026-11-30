@@ -15,7 +15,7 @@ swipe typing. For those you need to use Advanced Mode.
 1. Download the [contact card](public/DuckMyPhone.vcf) and save to phone's contact app or save to another contact account that syncs with your phone.
 
 ## Advanced Mode
-Advanced mode adds to your phone's dictionary. This will make your phone suggest the words if you misspell them and allow you to use the words when swipe typing. This requires setup on a Mac® with the same iCloud Drive® account as your phone and will also add the words to your computer's dictionary.
+Advanced mode adds to your phone's dictionary. This will make your phone suggest the words if you misspell them and allow you to use the words when swipe typing. This requires a Mac® signed in to the same Apple Account as your phone, and it will also add the words to your computer's dictionary.
 
 ### Requirements
 
@@ -56,7 +56,7 @@ directory `public`. Local preview: `npm install && npm run dev`.
 #### Disclaimer
 
 This project is not authorized, sponsored, or otherwise approved by Apple Inc.
-Apple logo®, iPhone®, Mac®, and iCloud Drive® are registered trademarks of Apple Inc.
+Apple logo®, iPhone®, Mac® and iCloud® are registered trademarks of Apple Inc.
 
 ---
 
