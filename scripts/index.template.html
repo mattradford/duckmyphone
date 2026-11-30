@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duck My Phone 🦆</title>
+  <meta name="description" content="Stop your iPhone autocorrecting your swearing. Add {{count}} words to your phone in one tap.">
+  <meta property="og:title" content="Duck My Phone 🦆">
+  <meta property="og:description" content="Stop your iPhone autocorrecting your swearing.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦆</text></svg>">
+  <style>
+    :root { --bg: #fff8d6; --ink: #1d1a12; --accent: #f2a900; --muted: #6b6250; --card: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1b1810; --ink: #f6efd9; --accent: #ffc233; --muted: #b5ab92; --card: #262115; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+    h1 { font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1.05; margin: 0 0 8px; }
+    .lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 32px; }
+    .card { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 0 0 20px;
+      box-shadow: 0 1px 0 rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.06); }
+    h2 { margin: 0 0 6px; font-size: 1.35rem; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px;
+      background: var(--accent); color: #1d1a12; font-weight: 700; text-decoration: none; }
+    ol { padding-left: 1.3em; } li { margin: 4px 0; }
+    details { margin-top: 28px; }
+    summary { cursor: pointer; font-weight: 700; }
+    .words { columns: 3 9em; column-gap: 1.5em; padding: 12px 0 0; margin: 0; list-style: none; color: var(--muted); }
+    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Duck My Phone 🦆</h1>
+  <p class="lede">Your iPhone thinks you meant <em>duck</em>. You didn't. Teach it {{count}} words it's too polite to know.</p>
+
+  <section class="card">
+    <h2>Easy mode</h2>
+    <p>Adds a contact whose name is every word, so autocorrect stops "fixing" them. It won't suggest them or let you swipe-type them; for that, use advanced mode.</p>
+    <a class="btn" href="/DuckMyPhone.vcf">Download the contact card</a>
+    <p>Open it on your iPhone and tap <strong>Add to Contacts</strong>, or add it to any contacts account that syncs with your phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>Advanced mode</h2>
+    <p>Adds the words as text replacements, so your phone suggests them and swipe typing works. You need a Mac signed in to the same Apple Account as your iPhone, with iCloud syncing on.</p>
+    <a class="btn" href="/DuckMyPhone.plist">Download the dictionary</a>
+    <ol>
+      <li>On the Mac, open <strong>System Settings → Keyboard → Text Replacements…</strong></li>
+      <li>Drag <em>DuckMyPhone.plist</em> into the list.</li>
+      <li>Wait for it to sync to your phone.</li>
+    </ol>
+    <p>This also adds the words on your Mac. Removing them there removes them from your phone too. More in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac">Apple's help</a>.</p>
+  </section>
+
+  <details>
+    <summary>See all {{count}} words (rude, obviously)</summary>
+    <ul class="words">
+{{words}}
+    </ul>
+  </details>
+
+  <footer>
+    <p>A <a href="https://mattrad.uk">mattrad</a> joint · <a href="https://github.com/mattradford/duckmyphone">Source on GitHub</a> · suggest a word with a pull request.</p>
+    <p>Not authorised, sponsored or approved by Apple Inc. iPhone, Mac and iCloud are trademarks of Apple Inc.</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "duckmyphone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stop your iPhone autocorrecting your swearing",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "words": "node scripts/build.mjs --wordlist",
+    "dev": "npm run build && wrangler pages dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

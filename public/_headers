@@ -1,0 +1,10 @@
+/DuckMyPhone.vcf
+  Content-Type: text/vcard; charset=utf-8
+
+/DuckMyPhone.plist
+  Content-Type: application/x-plist
+  Content-Disposition: attachment; filename="DuckMyPhone.plist"
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
