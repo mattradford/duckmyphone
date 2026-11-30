@@ -181,7 +181,7 @@ Specials:
 
 * `hts` → How's the serenity?
 
-### 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish (26)
+### 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish (25)
 
 * arsepiece
 * bampot
@@ -202,7 +202,6 @@ Specials:
 * hackit
 * jobbies
 * jobby
-* numpty
 * pish
 * pished
 * pishing
