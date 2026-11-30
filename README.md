@@ -3,7 +3,12 @@
 
 Files for adding obscenities to iPhone® and Android phones to stop autocorrect. Because you did not mean *duck*.
 
-The words are mostly **British English** (*arse*, *bellend*, *pillock*…), with some American ones too.
+Pick your swearing on the website: **Core** plus 🇬🇧 British, 🇺🇸 American,
+🇦🇺 Australian and 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish sets. The files in `public/` are the default
+mix (Core + British). Any other mix is a link, e.g.
+`https://duckmyphone.mattrad.uk/DuckMyPhone.vcf?r=core,au` (sets: `core`, `uk`,
+`us`, `au`, `scot`). Australian includes a special: type `hts` for "How's the
+serenity?" (dictionary only).
 
 Phones learn your swearing eventually. This gets it right from day one, and
 makes swipe typing work.
@@ -64,17 +69,20 @@ They can't import a word list. They learn from what you type, so type the words
 a few times. Or install Gboard and use the steps above.
 
 ## Adding words
-`words.txt` is the only list to edit (one word per line). Then run:
+The lists are in `words/`, one word per line: `core.txt`, `uk.txt`, `us.txt`,
+`au.txt`, `scot.txt`. Specials are `words/<set>.specials.tsv`
+(`shortcut<TAB>phrase`). Then run:
 
     npm run words
 
-That rebuilds the contact card, the iPhone dictionary, the Gboard dictionary
-and `wordlist.md`. The website is
-built from the same list by `npm run build` (Cloudflare Pages runs this).
+That rebuilds the default files and `wordlist.md`. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Hosting
 Cloudflare Pages, project `duckmyphone`: build command `npm run build`, output
-directory `public`. Local preview: `npm install && npm run dev`.
+directory `public`. A Pages Function (`functions/_middleware.js`) builds the
+files for any `?r=` mix, using the same code as the build (`lib/generate.js`).
+Local preview: `npm install && npm run dev`.
 
 #### Disclaimer
 

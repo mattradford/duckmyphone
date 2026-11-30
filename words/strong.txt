@@ -1,0 +1,18 @@
+# Example words matching these are starred on the picker (f**k).
+# One JavaScript regular expression per line. Shite counts as mild.
+fuck
+cunt
+shit(?!e)
+bastard
+bellend
+cock
+dick
+prick
+pussy
+twat
+wank
+bitch
+^ass(hole)?s?$
+^arse(hole)?s?$
+spunk
+jizz

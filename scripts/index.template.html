@@ -1,62 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Duck My Phone 🦆</title>
-  <meta name="description" content="Stop your phone autocorrecting your swearing. Add {{count}} words to your phone in one tap.">
-  <meta property="og:title" content="Duck My Phone 🦆">
-  <meta property="og:description" content="Stop your phone autocorrecting your swearing.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦆</text></svg>">
-  <style>
-    :root { --bg: #fff8d6; --ink: #1d1a12; --accent: #f2a900; --muted: #6b6250; --card: #ffffff; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #1b1810; --ink: #f6efd9; --accent: #ffc233; --muted: #b5ab92; --card: #262115; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--ink);
-      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
-    h1 { font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1.05; margin: 0 0 8px; }
-    .lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
-    .note { color: var(--muted); margin: 0 0 12px; }
-    .note:last-of-type { margin-bottom: 32px; }
-    .card { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 0 0 20px;
-      box-shadow: 0 1px 0 rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.06); }
-    h2 { margin: 0 0 6px; font-size: 1.35rem; }
-    .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px;
-      background: var(--accent); color: #1d1a12; font-weight: 700; text-decoration: none; }
-    ol { padding-left: 1.3em; } li { margin: 4px 0; }
-    details { margin-top: 28px; }
-    summary { cursor: pointer; font-weight: 700; }
-    .words { columns: 3 9em; column-gap: 1.5em; padding: 12px 0 0; margin: 0; list-style: none; color: var(--muted); }
-    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
-    a { color: inherit; }
-    .tabs { display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 18px; border-radius: 999px; background: var(--card);
-      box-shadow: 0 1px 0 rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.06); }
-    .tabs input { position: absolute; opacity: 0; pointer-events: none; }
-    .tabs label { padding: 8px 20px; border-radius: 999px; cursor: pointer; font-weight: 700; color: var(--muted); }
-    .tabs input:checked + label { background: var(--accent); color: #1d1a12; }
-    .tabs input:focus-visible + label { outline: 2px solid var(--ink); outline-offset: 2px; }
-    #panel-android { display: none; }
-    body:has(#tab-android:checked) #panel-iphone { display: none; }
-    body:has(#tab-android:checked) #panel-android { display: block; }
-  </style>
-</head>
-<body>
-<main>
   <h1>Duck My Phone 🦆</h1>
-  <p class="lede">Your phone thinks you meant <em>duck</em>. You didn't. Teach it {{count}} words it's too polite to know.</p>
-  <p class="note">The words are mostly British English: <em>arse</em>, <em>bellend</em>, <em>pillock</em> and friends, with some American ones for good measure.</p>
+  <p class="lede">Your phone thinks you meant <em>duck</em>. You didn't. Teach it the words it's too polite to know.</p>
   <p class="note">Phones learn your swearing eventually. This gets it right from day one, and makes swipe typing work.</p>
 
-  <details style="margin:0 0 28px">
-    <summary>See all {{count}} words (rude, obviously)</summary>
-    <ul class="words">
-{{words}}
-    </ul>
+  <h2 class="step"><b>1</b> Choose your swearing</h2>
+  <form class="card sets" id="picker" action="/" method="get">{{picker}}
+  </form>
+  <p class="total" aria-live="polite"><span>Your list</span><span id="total">{{count}} words</span></p>
+
+  <details class="card">
+    <summary id="see">See your <span class="n">{{count}}</span> words (rude, obviously)</summary>
+    <ul class="words" id="wordlist">{{words}}</ul>
   </details>
 
+  <h2 class="step"><b>2</b> Add it to your phone</h2>
   <div class="tabs" role="tablist" aria-label="Your phone">
     <input type="radio" name="phone" id="tab-iphone" checked>
     <label for="tab-iphone" role="tab">iPhone</label>
@@ -68,21 +24,25 @@
   <section class="card">
     <h2>Easy mode</h2>
     <p>Adds a contact whose name is every word, so autocorrect stops "fixing" them. It won't suggest them or let you swipe-type them; for that, use advanced mode. Undo it by deleting the contact.</p>
-    <a class="btn" href="/DuckMyPhone.vcf">Download the contact card</a>
+    <a class="btn dl" data-file="/DuckMyPhone.vcf" href="/DuckMyPhone.vcf">Download the contact card</a>
     <p>Open it on your iPhone and tap <strong>Add to Contacts</strong>, or add it to any contacts account that syncs with your phone.</p>
+    <p class="note specials-note" hidden>Specials (like <code>hts</code>) only work in advanced mode: a contact can't do shortcuts.</p>
   </section>
 
   <section class="card">
     <h2>Advanced mode</h2>
-    <p>Adds the words as text replacements, so your phone suggests them and swipe typing works. You need a Mac signed in to the same Apple Account as your iPhone. Text replacements sync between them through iCloud, not through a file, so iCloud must be on for both. The iPhone can't import the file itself.</p>
-    <a class="btn" href="/DuckMyPhone.plist">Download the dictionary</a>
-    <ol>
-      <li>Get the file onto the Mac: download it there, or use AirDrop, Dropbox or any other way.</li>
-      <li>On the Mac, open <strong>System Settings → Keyboard → Text Replacements…</strong></li>
-      <li>Drag <em>DuckMyPhone.plist</em> into the list.</li>
-      <li>Wait for it to sync to your phone.</li>
-    </ol>
-    <p>This also adds the words on your Mac. Removing them there removes them from your phone too. More in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac">Apple's help</a>.</p>
+    <p>Adds the words as text replacements, so your phone suggests them and swipe typing works. You need a Mac signed in to the same Apple Account as your iPhone, with iCloud on for both: text replacements sync through iCloud. The iPhone can't import the file itself.</p>
+    <a class="btn dl" data-file="/DuckMyPhone.plist" href="/DuckMyPhone.plist">Download the dictionary</a>
+    <details>
+      <summary>How to install it on your Mac</summary>
+      <ol>
+        <li>Get the file onto the Mac: download it there, or use AirDrop, Dropbox or any other way.</li>
+        <li>On the Mac, open <strong>System Settings → Keyboard → Text Replacements…</strong></li>
+        <li>Drag <em>DuckMyPhone.plist</em> into the list.</li>
+        <li>Wait for it to sync to your phone.</li>
+      </ol>
+      <p>This also adds the words on your Mac. Removing them there removes them from your phone too. More in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl2a7bd795/mac">Apple's help</a>.</p>
+    </details>
   </section>
   </div>
 
@@ -94,24 +54,76 @@
       <li><strong>Stop it hiding swearing:</strong> Gboard settings → <strong>Text correction</strong> → turn off <strong>Block offensive words</strong>.</li>
       <li><strong>Add the words:</strong> download the dictionary on your phone, then Gboard settings → <strong>Dictionary → Personal dictionary</strong> → pick your language (or All languages) → <strong>⋮ → Import</strong>, and choose <em>DuckMyPhone-Gboard.zip</em>.</li>
     </ol>
-    <a class="btn" href="/DuckMyPhone-Gboard.zip">Download the Gboard dictionary</a>
+    <a class="btn dl" data-file="/DuckMyPhone-Gboard.zip" href="/DuckMyPhone-Gboard.zip">Download the Gboard dictionary</a>
     <p>Import it once only. Importing the same dictionary twice can upset Gboard until you restart your phone.</p>
   </section>
-
   <section class="card">
     <h2>Samsung Keyboard and others</h2>
     <p>Samsung Keyboard and SwiftKey can't import a word list. They learn from what you type, so type the words a few times and they'll stop "correcting" them. Or switch to Gboard (free on the Play Store) and use the steps above.</p>
   </section>
   </div>
 
-  <footer>
-    <p>A <a href="https://mattrad.uk">mattrad</a> joint · <a href="https://github.com/mattradford/duckmyphone">Source on GitHub</a> · suggest a word with a pull request.</p>
-    <p>Not authorised, sponsored or approved by Apple or Google. iPhone, Mac and iCloud are trademarks of Apple Inc. Android and Gboard are trademarks of Google LLC.</p>
-  </footer>
-</main>
+  <a class="remove" href="/remove/"><strong>Changed your mind, or dropping a region?</strong> How to remove the words →</a>
+
+  <section class="faq">
+    <h2 class="step">FAQ</h2>
+    <h3>Where is my favourite slur?</h3>
+    <p>I'm not doing that. Get ducked.</p>
+    <h3>How do I contribute swear words?</h3>
+    <p>Open a pull request on <a href="https://github.com/mattradford/duckmyphone">GitHub</a>; the <a href="https://github.com/mattradford/duckmyphone/blob/main/CONTRIBUTING.md">contributing guide</a> says how. Or open an issue with the word.</p>
+    <h3>Any plans for non-English?</h3>
+    <p>No, but fork the repo.</p>
+    <h3>Can I suggest a region or country?</h3>
+    <p>Sure, open a PR with the word list. There's British, American, Australian and Scottish so far.</p>
+  </section>
+
 <script>
-  // Show the Android steps by default on Android phones.
+(() => {
+  // Android phones see the Android steps first.
   if (/Android/i.test(navigator.userAgent)) document.getElementById("tab-android").checked = true;
+
+  const boxes = [...document.querySelectorAll('#picker input[name="r"]')];
+  const DEFAULT = ["core", "uk"];
+  let sets = null;
+
+  // Starting choice: ?r= in the address, else a guess from the browser language.
+  const q = new URLSearchParams(location.search).get("r");
+  let start = q != null ? q.split(",") : null;
+  if (!start) {
+    const lang = (navigator.language || "").toLowerCase();
+    start = lang === "en-au" || lang === "en-nz" ? ["core", "au"] : lang === "en-us" ? ["core", "us"] : DEFAULT;
+  }
+  boxes.forEach((b) => (b.checked = start.includes(b.value)));
+
+  const chosen = () => boxes.filter((b) => b.checked).map((b) => b.value);
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+  function update() {
+    const keys = chosen();
+    const isDefault = keys.join() === DEFAULT.join();
+    document.querySelectorAll(".dl").forEach((a) => {
+      a.href = isDefault ? a.dataset.file : `${a.dataset.file}?r=${keys.join(",")}`;
+      a.setAttribute("aria-disabled", keys.length ? "false" : "true");
+    });
+    const url = new URL(location.href);
+    if (isDefault) url.searchParams.delete("r"); else url.searchParams.set("r", keys.join(","));
+    history.replaceState(null, "", url);
+    if (!sets) return;
+    const picked = sets.filter((s) => keys.includes(s.key));
+    const words = [...new Set(picked.flatMap((s) => s.words))].sort((a, b) => a.localeCompare(b));
+    const specials = picked.flatMap((s) => s.specials);
+    const n = words.length;
+    document.getElementById("total").textContent = keys.length
+      ? `${n} words${specials.length ? ` + ${specials.length} special${specials.length > 1 ? "s" : ""}` : ""}`
+      : "Pick at least one";
+    document.querySelector("#see .n").textContent = n;
+    document.getElementById("wordlist").innerHTML = words.map((w) => `<li>${esc(w)}</li>`).join("");
+    document.querySelectorAll(".specials-note").forEach((p) => (p.hidden = !specials.length));
+  }
+
+  boxes.forEach((b) => b.addEventListener("change", update));
+  document.getElementById("picker").addEventListener("submit", (e) => e.preventDefault());
+  update();
+  fetch("/words.json").then((r) => r.json()).then((d) => { sets = d.sets; update(); }).catch(() => {});
+})();
 </script>
-</body>
-</html>

@@ -1,56 +1,29 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 30 November 2026
+Updated: 30 November 2026. 181 words.
+
+### 🦆 Core (75)
 
 * anal
 * anally
 * anus
 * anuses
-* arse
-* arsed
-* arsehole
-* arseholes
-* arses
-* arsewipe
-* ass
-* assed
-* asses
-* assfucker
-* assfuckers
-* asshole
-* assholes
-* assmuncher
-* assmunchers
 * ballsack
 * bastard
 * bastards
 * bdsm
-* bellend
-* bellends
-* berk
-* berks
 * bitch
 * bitches
 * bitchy
 * bitties
 * blowjob
 * blowjobs
-* bollock
-* bollocked
-* bollocking
-* bollocks
 * boner
 * boners
 * boob
 * boobs
-* bugger
-* buggered
 * bullshit
-* bumfluff
-* bumhole
-* butthole
-* chuffing
 * cock
 * cockbag
 * cockbags
@@ -60,15 +33,12 @@ Updated: 30 November 2026
 * cocksucker
 * cocksuckers
 * cocksucking
-* cockwomble
-* cockwombles
 * crap
 * crappy
 * craptastic
 * cunnilingus
 * cunt
 * cunts
-* dammit
 * damn
 * dick
 * dickall
@@ -76,68 +46,87 @@ Updated: 30 November 2026
 * dicks
 * dildo
 * dildos
-* dumbass
-* dumbasses
-* fannies
-* fanny
-* frigging
 * fuck
 * fucked
 * fucker
 * fucking
 * fucks
-* gobshite
-* gobshites
-* ho
 * horseshit
-* hos
-* jackass
-* jackasses
 * jism
 * jizz
-* jobbies
-* jobby
-* knobcheese
-* knobend
-* knobhead
-* knobheads
-* knockers
-* minge
 * motherfucker
 * motherfuckers
 * motherfucking
 * muff
-* nadgers
-* numpty
 * penis
-* pillock
-* pisshead
-* plonker
 * pussies
 * pussy
-* scrote
 * shart
 * sharted
 * shat
 * shit
-* shite
-* shitehawk
 * shits
 * shitter
 * shitty
 * splooge
 * spunk
 * spunked
-* tadger
 * tit
 * tits
 * titties
 * titty
+* turd
+* turds
+* whore
+* whores
+* whorish
+
+### 🇬🇧 British (52)
+
+* arse
+* arsed
+* arsehole
+* arseholes
+* arses
+* arsewipe
+* bellend
+* bellends
+* berk
+* berks
+* bollock
+* bollocked
+* bollocking
+* bollocks
+* bugger
+* buggered
+* bumfluff
+* bumhole
+* chuffing
+* cockwomble
+* cockwombles
+* fannies
+* fanny
+* frigging
+* gobshite
+* gobshites
+* knobcheese
+* knobend
+* knobhead
+* knobheads
+* knockers
+* minge
+* nadgers
+* numpty
+* pillock
+* pisshead
+* plonker
+* scrote
+* shite
+* shitehawk
+* tadger
 * todger
 * tosser
 * tossers
-* turd
-* turds
 * twat
 * twats
 * twatted
@@ -146,8 +135,70 @@ Updated: 30 November 2026
 * wanker
 * wankers
 * wazzock
+
+### 🇺🇸 American (19)
+
+* ass
+* assed
+* asses
+* assfucker
+* assfuckers
+* asshole
+* assholes
+* assmuncher
+* assmunchers
+* butthole
+* dammit
+* dumbass
+* dumbasses
+* ho
+* hos
+* jackass
+* jackasses
 * weeb
 * weebs
-* whore
-* whores
-* whorish
+
+### 🇦🇺 Australian (14)
+
+* bludger
+* dag
+* deadshit
+* drongo
+* dropkick
+* dunny
+* galah
+* perve
+* perving
+* root
+* rooted
+* rooting
+* shitcunt
+* sook
+
+Specials:
+
+* `hts` → How's the serenity?
+
+### 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish (21)
+
+* bampot
+* bampots
+* bawbag
+* bawbags
+* bawheid
+* baws
+* boab
+* boaby
+* boak
+* dobber
+* fannybaws
+* fud
+* fuds
+* jobbies
+* jobby
+* pish
+* pished
+* pishing
+* radge
+* roaster
+* walloper
