@@ -1,5 +1,5 @@
 # Duck My Phone 🦆
-**[duckme.mattrad.uk](https://duckme.mattrad.uk)**
+**[duckmyphone.mattrad.uk](https://duckmyphone.mattrad.uk)**
 
 Files for adding obscenities to iPhone® to stop autocorrect. Because you did not mean *duck*.
 
@@ -47,7 +47,7 @@ That rebuilds the contact card, the dictionary and `wordlist.md`. The website is
 built from the same list by `npm run build` (Cloudflare Pages runs this).
 
 ## Hosting
-Cloudflare Pages, project `duckme`: build command `npm run build`, output
+Cloudflare Pages, project `duckmyphone`: build command `npm run build`, output
 directory `public`. Local preview: `npm install && npm run dev`.
 
 #### Disclaimer

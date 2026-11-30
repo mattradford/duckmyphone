@@ -1,7 +1,7 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 21 August 2022
+Updated: 30 November 2026
 
 * anal
 * anally
@@ -64,12 +64,6 @@ Updated: 21 August 2022
 * dildos
 * dumbass
 * dumbasses
-* dyke
-* dykes
-* fag
-* faggot
-* faggots
-* fags
 * fuck
 * fucked
 * fucker

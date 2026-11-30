@@ -370,42 +370,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>dyke</string>
-		<key>shortcut</key>
-		<string>dyke</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>dykes</string>
-		<key>shortcut</key>
-		<string>dykes</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>fag</string>
-		<key>shortcut</key>
-		<string>fag</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>faggot</string>
-		<key>shortcut</key>
-		<string>faggot</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>faggots</string>
-		<key>shortcut</key>
-		<string>faggots</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>fags</string>
-		<key>shortcut</key>
-		<string>fags</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>fuck</string>
 		<key>shortcut</key>
 		<string>fuck</string>
