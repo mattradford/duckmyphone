@@ -352,6 +352,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>dickhead</string>
+		<key>shortcut</key>
+		<string>dickhead</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>dickheads</string>
+		<key>shortcut</key>
+		<string>dickheads</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>dickhole</string>
 		<key>shortcut</key>
 		<string>dickhole</string>

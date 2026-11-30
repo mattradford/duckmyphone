@@ -21,7 +21,6 @@ for (const { key } of SETS) {
     seen.set(w, key);
   }
 }
-const strong = lines("words/strong.txt");
 const card = read("scripts/card.vcf");
 
 writeFileSync("functions/_data.js",
@@ -33,7 +32,7 @@ writeFileSync("public/DuckMyPhone.plist", plist(def.words, def.specials));
 writeFileSync("public/DuckMyPhone-Gboard.zip", gboard(def.words, def.specials));
 
 const sets = SETS.map((s) => ({ ...s, words: data.words[s.key], specials: data.specials[s.key] }));
-writeFileSync("public/words.json", JSON.stringify({ sets, strong, default: DEFAULT }));
+writeFileSync("public/words.json", JSON.stringify({ sets, default: DEFAULT }));
 
 const total = new Set(Object.values(data.words).flat()).size;
 if (process.argv.includes("--wordlist")) {
@@ -45,8 +44,6 @@ if (process.argv.includes("--wordlist")) {
 
 // Pages. Shared head/foot so the three pages match.
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-const strongRe = strong.map((p) => new RegExp(p));
-const star = (w) => (strongRe.some((r) => r.test(w)) ? (w.length <= 3 ? w[0] + "*".repeat(w.length - 1) : w[0] + "*".repeat(w.length - 2) + w.at(-1)) : w);
 const shell = read("scripts/shell.html");
 const page = (file, title, body) => {
   writeFileSync(file, shell.replace("{{title}}", title).replace("{{body}}", body).replaceAll("{{total}}", String(total)));
@@ -57,7 +54,7 @@ const picker = sets.map((s) => `
         <input type="checkbox" name="r" value="${s.key}"${DEFAULT.includes(s.key) ? " checked" : ""}>
         <span class="set-flag" aria-hidden="true">${s.flag}</span>
         <span class="set-text"><strong>${esc(s.label)}</strong>
-          <span class="set-ex">${s.examples.map((w) => esc(star(w))).join(", ")}…</span>${s.specials.map(([a, b]) => `
+          <span class="set-ex">${esc(s.examples)}…</span>${s.specials.map(([a, b]) => `
           <span class="special">✨ Special: type <code>${esc(a)}</code> → “${esc(b)}”</span>`).join("")}</span>
         <span class="set-count">${s.words.length}</span>
       </label>`).join("");

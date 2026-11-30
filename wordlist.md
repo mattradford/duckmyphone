@@ -1,7 +1,7 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 30 November 2026. 181 words.
+Updated: 30 November 2026. 185 words.
 
 ### 🦆 Core (75)
 
@@ -81,7 +81,7 @@ Updated: 30 November 2026. 181 words.
 * whores
 * whorish
 
-### 🇬🇧 British (52)
+### 🇬🇧 British (54)
 
 * arse
 * arsed
@@ -104,6 +104,8 @@ Updated: 30 November 2026. 181 words.
 * chuffing
 * cockwomble
 * cockwombles
+* dickhead
+* dickheads
 * fannies
 * fanny
 * frigging
@@ -158,11 +160,13 @@ Updated: 30 November 2026. 181 words.
 * weeb
 * weebs
 
-### 🇦🇺 Australian (14)
+### 🇦🇺 Australian (16)
 
 * bludger
 * dag
 * deadshit
+* dipshit
+* dipshits
 * drongo
 * dropkick
 * dunny
