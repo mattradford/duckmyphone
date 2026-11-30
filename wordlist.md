@@ -1,9 +1,9 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 30 November 2026. 187 words.
+Updated: 30 November 2026. 189 words.
 
-### 🦆 Core (75)
+### 🦆 Core (76)
 
 * anal
 * anally
@@ -46,6 +46,7 @@ Updated: 30 November 2026. 187 words.
 * dicks
 * dildo
 * dildos
+* dipshit
 * fuck
 * fucked
 * fucker
@@ -160,7 +161,7 @@ Updated: 30 November 2026. 187 words.
 * weeb
 * weebs
 
-### 🇦🇺 Australian (14)
+### 🇦🇺 Australian (15)
 
 * bludger
 * dag
@@ -169,6 +170,7 @@ Updated: 30 November 2026. 187 words.
 * dropkick
 * dunny
 * galah
+* hovercunt
 * perve
 * perving
 * root

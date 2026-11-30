@@ -388,6 +388,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>dipshit</string>
+		<key>shortcut</key>
+		<string>dipshit</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>fannies</string>
 		<key>shortcut</key>
 		<string>fannies</string>
