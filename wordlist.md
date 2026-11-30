@@ -1,7 +1,7 @@
 ## Duck My Phone
 
 ### Word List
-Updated: 30 November 2026. 183 words.
+Updated: 30 November 2026. 187 words.
 
 ### 🦆 Core (75)
 
@@ -181,8 +181,9 @@ Specials:
 
 * `hts` → How's the serenity?
 
-### 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish (21)
+### 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish (26)
 
+* arsepiece
 * bampot
 * bampots
 * bawbag
@@ -192,12 +193,16 @@ Specials:
 * boab
 * boaby
 * boak
+* dafty
 * dobber
+* eejit
 * fannybaws
 * fud
 * fuds
+* hackit
 * jobbies
 * jobby
+* numpty
 * pish
 * pished
 * pishing
