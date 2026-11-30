@@ -5,6 +5,9 @@ Files for adding obscenities to iPhone® to stop autocorrect. Because you did no
 
 The words are mostly **British English** (*arse*, *bellend*, *pillock*…), with some American ones too.
 
+Since iOS 17, your iPhone learns your swearing eventually. This gets it right
+from day one, and makes swipe typing work.
+
 ## Word List
 [See the word list](wordlist.md)
 

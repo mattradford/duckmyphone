@@ -19,7 +19,8 @@
     main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
     h1 { font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1.05; margin: 0 0 8px; }
     .lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
-    .note { color: var(--muted); margin: 0 0 32px; }
+    .note { color: var(--muted); margin: 0 0 12px; }
+    .note:last-of-type { margin-bottom: 32px; }
     .card { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 0 0 20px;
       box-shadow: 0 1px 0 rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.06); }
     h2 { margin: 0 0 6px; font-size: 1.35rem; }
@@ -38,6 +39,7 @@
   <h1>Duck My iPhone 🦆</h1>
   <p class="lede">Your iPhone thinks you meant <em>duck</em>. You didn't. Teach it {{count}} words it's too polite to know.</p>
   <p class="note">The words are mostly British English: <em>arse</em>, <em>bellend</em>, <em>pillock</em> and friends, with some American ones for good measure.</p>
+  <p class="note">Since iOS 17, your iPhone learns your swearing eventually. This gets it right from day one, and makes swipe typing work.</p>
 
   <section class="card">
     <h2>Easy mode</h2>
