@@ -34,6 +34,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>arsed</string>
+		<key>shortcut</key>
+		<string>arsed</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>arsehole</string>
+		<key>shortcut</key>
+		<string>arsehole</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>arseholes</string>
+		<key>shortcut</key>
+		<string>arseholes</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>arses</string>
 		<key>shortcut</key>
 		<string>arses</string>
@@ -118,6 +136,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>bellend</string>
+		<key>shortcut</key>
+		<string>bellend</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bellends</string>
+		<key>shortcut</key>
+		<string>bellends</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>bitch</string>
 		<key>shortcut</key>
 		<string>bitch</string>
@@ -160,6 +190,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>bollocking</string>
+		<key>shortcut</key>
+		<string>bollocking</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>bollocks</string>
 		<key>shortcut</key>
 		<string>bollocks</string>
@@ -187,6 +223,18 @@
 		<string>boobs</string>
 		<key>shortcut</key>
 		<string>boobs</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bugger</string>
+		<key>shortcut</key>
+		<string>bugger</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>buggered</string>
+		<key>shortcut</key>
+		<string>buggered</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -412,6 +460,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>gobshite</string>
+		<key>shortcut</key>
+		<string>gobshite</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>ho</string>
 		<key>shortcut</key>
 		<string>ho</string>
@@ -454,9 +508,27 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>knobhead</string>
+		<key>shortcut</key>
+		<string>knobhead</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>knobheads</string>
+		<key>shortcut</key>
+		<string>knobheads</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>knockers</string>
 		<key>shortcut</key>
 		<string>knockers</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>minge</string>
+		<key>shortcut</key>
+		<string>minge</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -487,6 +559,12 @@
 		<string>penis</string>
 		<key>shortcut</key>
 		<string>penis</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>pisshead</string>
+		<key>shortcut</key>
+		<string>pisshead</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -535,6 +613,12 @@
 		<string>shit</string>
 		<key>shortcut</key>
 		<string>shit</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>shite</string>
+		<key>shortcut</key>
+		<string>shite</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -604,6 +688,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>tosser</string>
+		<key>shortcut</key>
+		<string>tosser</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>tossers</string>
+		<key>shortcut</key>
+		<string>tossers</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>turd</string>
 		<key>shortcut</key>
 		<string>turd</string>
@@ -628,6 +724,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>twatted</string>
+		<key>shortcut</key>
+		<string>twatted</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>twunt</string>
 		<key>shortcut</key>
 		<string>twunt</string>
@@ -649,6 +751,12 @@
 		<string>wankers</string>
 		<key>shortcut</key>
 		<string>wankers</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>wazzock</string>
+		<key>shortcut</key>
+		<string>wazzock</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
