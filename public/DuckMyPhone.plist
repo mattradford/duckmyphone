@@ -58,6 +58,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>arsewipe</string>
+		<key>shortcut</key>
+		<string>arsewipe</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>ass</string>
 		<key>shortcut</key>
 		<string>ass</string>
@@ -184,6 +190,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>bollock</string>
+		<key>shortcut</key>
+		<string>bollock</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bollocked</string>
+		<key>shortcut</key>
+		<string>bollocked</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>bollocking</string>
 		<key>shortcut</key>
 		<string>bollocking</string>
@@ -238,9 +256,27 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>bumfluff</string>
+		<key>shortcut</key>
+		<string>bumfluff</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>bumhole</string>
+		<key>shortcut</key>
+		<string>bumhole</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>butthole</string>
 		<key>shortcut</key>
 		<string>butthole</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>chuffing</string>
+		<key>shortcut</key>
+		<string>chuffing</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -412,6 +448,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>fannies</string>
+		<key>shortcut</key>
+		<string>fannies</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>fanny</string>
+		<key>shortcut</key>
+		<string>fanny</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>frigging</string>
+		<key>shortcut</key>
+		<string>frigging</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>fuck</string>
 		<key>shortcut</key>
 		<string>fuck</string>
@@ -445,6 +499,12 @@
 		<string>gobshite</string>
 		<key>shortcut</key>
 		<string>gobshite</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>gobshites</string>
+		<key>shortcut</key>
+		<string>gobshites</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -487,6 +547,24 @@
 		<string>jizz</string>
 		<key>shortcut</key>
 		<string>jizz</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>jobby</string>
+		<key>shortcut</key>
+		<string>jobby</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>knobcheese</string>
+		<key>shortcut</key>
+		<string>knobcheese</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>knobend</string>
+		<key>shortcut</key>
+		<string>knobend</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -538,15 +616,39 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>nadgers</string>
+		<key>shortcut</key>
+		<string>nadgers</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>numpty</string>
+		<key>shortcut</key>
+		<string>numpty</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>penis</string>
 		<key>shortcut</key>
 		<string>penis</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>pillock</string>
+		<key>shortcut</key>
+		<string>pillock</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>pisshead</string>
 		<key>shortcut</key>
 		<string>pisshead</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>plonker</string>
+		<key>shortcut</key>
+		<string>plonker</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -598,6 +700,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>shitehawk</string>
+		<key>shortcut</key>
+		<string>shitehawk</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>shits</string>
 		<key>shortcut</key>
 		<string>shits</string>
@@ -622,6 +730,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>spunk</string>
+		<key>shortcut</key>
+		<string>spunk</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>spunked</string>
+		<key>shortcut</key>
+		<string>spunked</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>tadger</string>
+		<key>shortcut</key>
+		<string>tadger</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>tit</string>
 		<key>shortcut</key>
 		<string>tit</string>
@@ -643,6 +769,12 @@
 		<string>titty</string>
 		<key>shortcut</key>
 		<string>titty</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>todger</string>
+		<key>shortcut</key>
+		<string>todger</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
