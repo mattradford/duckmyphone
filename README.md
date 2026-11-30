@@ -87,3 +87,5 @@ Android and Gboard are trademarks of Google LLC.
 ---
 
 Thanks for checking out my project! _Get your ducks in a row_. :duck:
+
+The contact photo is the duck from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google, Apache License 2.0.
